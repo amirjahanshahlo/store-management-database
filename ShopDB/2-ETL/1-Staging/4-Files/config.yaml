@@ -1,0 +1,12 @@
+
+server: localhost
+
+database: Shop
+
+folder_path: D:/Data
+
+import yaml
+
+config = yaml.safe_load(
+    open('config.yaml')
+)
